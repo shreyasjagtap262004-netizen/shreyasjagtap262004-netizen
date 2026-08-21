@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Imran Alam
+# 💫 Hi 👋, I'm Shreyas Jagtap
 A passionate Data Scientist || Data Analyst **
 Email Me 👉 ✉️ **shreyasjagtap262004@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 # 💫 About Me:
